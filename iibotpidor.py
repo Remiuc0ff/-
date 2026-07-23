@@ -3,17 +3,6 @@ import re
 from telethon import types
 from .. import loader, utils
 
-#
-# ░█░█░█▀▀░█▀█░█▀▀░▀█▀░█▀▄░█▀▀
-# ░▄▀▄░█▀▀░█░█░▀▀█░░█░░█░█░█▀▀
-# ░▀░▀░▀▀▀░▀░▀░▀▀▀░▀▀▀░▀▀░░▀▀▀
-#
-# 🔒 Licensed under the AGPL-3.0
-# 🥱 Im not allowing to edit this module.
-# 🌐 https://www.gnu.org/licenses/agpl-3.0.html
-# meta developer: @XenSideMOD
-#
-
 @loader.tds
 class GeniusMod(loader.Module):
     strings = {
